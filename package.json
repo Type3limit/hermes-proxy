@@ -1,0 +1,16 @@
+{
+  "name": "hermes-proxy",
+  "version": "1.0.0",
+  "description": "Anthropic-compatible proxy for Hermes inference API",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2",
+    "eventsource-parser": "^2.0.1"
+  }
+}
